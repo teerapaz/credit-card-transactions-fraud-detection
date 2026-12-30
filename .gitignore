@@ -1,0 +1,44 @@
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.python-version
+
+# ---------- Jupyter ----------
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# ---------- Data & checkpoints (large / not redistributable) ----------
+# Raw Kaggle files and the Parquet checkpoint written in Part 3 (3.6)
+data/
+*.parquet
+*.feather
+*.pkl
+*.pickle
+transactions_data.csv
+cards_data.csv
+users_data.csv
+train_fraud_labels.json
+mcc_codes.json
+# kagglehub download cache
+.cache/
+kagglehub/
+
+# ---------- Credentials ----------
+kaggle.json
+.env
+*.key
+
+# ---------- macOS / editors ----------
+.DS_Store
+.AppleDouble
+.vscode/
+.idea/
+
+# ---------- Word / LaTeX temp files ----------
+~$*.docx
+*.aux
+*.log
